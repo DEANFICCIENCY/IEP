@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="14.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <BuildTasksDirectory Condition=" '$(BuildTasksDirectory)' == ''">$(MSBuildProgramFiles32)\MSBuild\Microsoft\Dynamics\AX</BuildTasksDirectory>
+    <Model>FleetManagement</Model>
+    <TargetFrameworkVersion>v4.6</TargetFrameworkVersion>
+    <OutputPath>bin</OutputPath>
+    <SchemaVersion>2.0</SchemaVersion>
+    <GenerateCrossReferences>True</GenerateCrossReferences>
+    <RunAppCheckerRules>False</RunAppCheckerRules>
+    <LogAppcheckerDiagsAsErrors>False</LogAppcheckerDiagsAsErrors>
+    <DeployOnline>False</DeployOnline>
+    <ProjectGuid>{b72b497b-c925-4e62-9af3-46b6e8ad287d}</ProjectGuid>
+    <Name>IEP</Name>
+    <RootNamespace>IEP</RootNamespace>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|AnyCPU'">
+    <Configuration>Debug</Configuration>
+    <DBSyncInBuild>False</DBSyncInBuild>
+    <GenerateFormAdaptors>False</GenerateFormAdaptors>
+    <Company>
+    </Company>
+    <Partition>initial</Partition>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DataEntityExpandParentChildRelations>False</DataEntityExpandParentChildRelations>
+    <DataEntityUseLabelTextAsFieldName>False</DataEntityUseLabelTextAsFieldName>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Debug' ">
+    <DebugSymbols>true</DebugSymbols>
+    <EnableUnmanagedDebugging>false</EnableUnmanagedDebugging>
+  </PropertyGroup>
+  <ItemGroup>
+    <Content Include="AxClass\IEPFormEventHandlers">
+      <SubType>Content</SubType>
+      <Name>IEPFormEventHandlers</Name>
+      <Link>IEPFormEventHandlers</Link>
+    </Content>
+    <Content Include="AxClass\IEPServices">
+      <SubType>Content</SubType>
+      <Name>IEPServices</Name>
+      <Link>IEPServices</Link>
+    </Content>
+    <Content Include="AxEdt\IEPLongString">
+      <SubType>Content</SubType>
+      <Name>IEPLongString</Name>
+      <Link>IEPLongString</Link>
+    </Content>
+    <Content Include="AxEdt\Longstring">
+      <SubType>Content</SubType>
+      <Name>Longstring</Name>
+      <Link>Longstring</Link>
+    </Content>
+    <Content Include="AxEnum\yesno">
+      <SubType>Content</SubType>
+      <Name>yesno</Name>
+      <Link>yesno</Link>
+    </Content>
+    <Content Include="AxForm\IEPAssistantSelect">
+      <SubType>Content</SubType>
+      <Name>IEPAssistantSelect</Name>
+      <Link>IEPAssistantSelect</Link>
+    </Content>
+    <Content Include="AxForm\IEPForm">
+      <SubType>Content</SubType>
+      <Name>IEPForm</Name>
+      <Link>IEPForm</Link>
+    </Content>
+    <Content Include="AxMenuExtension\FleetManagement.FleetManagement">
+      <SubType>Content</SubType>
+      <Name>FleetManagement.FleetManagement</Name>
+      <Link>FleetManagement.FleetManagement</Link>
+    </Content>
+    <Content Include="AxMenuItemDisplay\IEPAssistantSelectMenuItem">
+      <SubType>Content</SubType>
+      <Name>IEPAssistantSelectMenuItem</Name>
+      <Link>IEPAssistantSelectMenuItem</Link>
+    </Content>
+    <Content Include="AxMenuItemDisplay\IEPMenu">
+      <SubType>Content</SubType>
+      <Name>IEPMenu</Name>
+      <Link>IEPMenu</Link>
+    </Content>
+    <Content Include="AxMenu\Main_IEPMenu">
+      <SubType>Content</SubType>
+      <Name>Main_IEPMenu</Name>
+      <Link>Main_IEPMenu</Link>
+    </Content>
+    <Content Include="AxTable\IEPTable">
+      <SubType>Content</SubType>
+      <Name>IEPTable</Name>
+      <Link>IEPTable</Link>
+    </Content>
+  </ItemGroup>
+  <Import Project="$(MSBuildBinPath)\Microsoft.Common.targets" />
+  <Import Project="$(BuildTasksDirectory)\Microsoft.Dynamics.Framework.Tools.BuildTasks.17.0.targets" />
+</Project>
